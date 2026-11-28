@@ -1,4 +1,4 @@
-# Task #02: Analytical Thinking Driven by Design Thinking
+# Task #12: Analytical Thinking Driven by Design Thinking
 
 **Course:** Critical Thinking, Design Thinking, Leadership and Teamwork  
 **Startup Product:** HydroTrack – Smart Hydration Water Bottle  
